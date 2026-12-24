@@ -8,7 +8,7 @@ Soy estudiante de la carrera de **Ingeniería en Informática**, me gusta colab
 
 <h2><img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExdXl3MDk4am9ubDdxd244NzNlYmN0cXJsaWF4MGE2M2hncWp4bnppcCZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/WqXjQsd0MAhc2CvtkQ/giphy.gif" width=25> Medios de contacto</h2> 
 <a href="mailto:bmeza9407@gmail.com"><img src="https://img.shields.io/badge/Gmail-%23D14836.svg?style=for-the-badge&logo=gmail&logoColor=white"></a>  
-<a href="https://github.com/reichambeadora"><img src="https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white"></a>
+<a href="https://github.com/thebluestormdev"><img src="https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white"></a>
 
 <h2><img src="https://media.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif" width="25px"> Habilidades</h2>
 
@@ -34,7 +34,7 @@ Soy estudiante de la carrera de **Ingeniería en Informática**, me gusta colab
 <h2><img src="https://media.giphy.com/media/cj87CxfRtrUifF3Ryk/giphy.gif" width="25px"> Estadísticas de GitHub:</h2>  
 <div>
   
-[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=reichambeadora&rank_icon=percentile&show_icons=true&include_all_commits=true&theme=transparent)](https://github-stats-extended.vercel.app/api?username=reichambeadora&rank_icon=percentile&show_icons=true&include_all_commits=true&theme=transparent)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=reichambeadora&rank_icon=percentile&show_icons=true&include_all_commits=true&theme=transparent)](https://github-stats-extended.vercel.app/api?username=thebluestormdev&rank_icon=percentile&show_icons=true&include_all_commits=true&theme=transparent)
   
 [![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=reichambeadora&theme=transparent&locale=es&mode=weekly)](https://git.io/streak-stats)
 </div>
