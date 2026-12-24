@@ -2,7 +2,7 @@
   <img width=140 height=140 src='https://avatars.githubusercontent.com/u/56482736?v=4'>
 </div>
 
-<h1 align="center"><b>Hola, Soy Rei </b><img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
+<h1 align="center"><b>Hola, Soy BlueStorm </b><img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
 
 Soy estudiante de la carrera de **Ingeniería en Informática**, me gusta colaborar en proyectos de software libre. Trato de ampliar mis conocimientos en **desarrollo back-end**, actualmente trabajo como un **desarrollador backend independiente**.  
 
