@@ -34,7 +34,7 @@ Soy estudiante de la carrera de **Ingeniería en Informática**, me gusta colab
 <h2><img src="https://media.giphy.com/media/cj87CxfRtrUifF3Ryk/giphy.gif" width="25px"> Estadísticas de GitHub:</h2>  
 <div>
   
-[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=reichambeadora&rank_icon=percentile&show_icons=true&include_all_commits=true&theme=transparent)](https://github-stats-extended.vercel.app/api?username=thebluestormdev&rank_icon=percentile&show_icons=true&include_all_commits=true&theme=transparent)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=thebluestormdev&rank_icon=percentile&show_icons=true&include_all_commits=true&theme=transparent)](https://github-stats-extended.vercel.app/api?username=thebluestormdev&rank_icon=percentile&show_icons=true&include_all_commits=true&theme=transparent)
   
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=reichambeadora&theme=transparent&locale=es&mode=weekly)](https://git.io/streak-stats)
+[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=thebluestormdev&theme=transparent&locale=es&mode=weekly)](https://git.io/streak-stats)
 </div>
